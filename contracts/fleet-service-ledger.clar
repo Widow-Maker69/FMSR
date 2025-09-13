@@ -101,7 +101,7 @@
 ;; @desc Gets current block height safely
 ;; @returns uint
 (define-private (get-current-block-height)
-  (default-to u0 (get-block-info? burn-block-height (- burn-block-height u1)))
+  block-height
 )
 
 ;;;;;;;;;;;;;;;;;;;;
